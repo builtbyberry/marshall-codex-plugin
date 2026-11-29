@@ -38,6 +38,9 @@
                 "worker_list": {
                     "approval_mode": "approve"
                 },
+                "worker_performance": {
+                    "approval_mode": "approve"
+                },
                 "autonomy_get": {
                     "approval_mode": "approve"
                 },
